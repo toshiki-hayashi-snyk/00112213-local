@@ -1,0 +1,70 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<TargetFramework>net5.0</TargetFramework>
+<OutputType>Exe</OutputType>
+<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+</PropertyGroup>
+<!-- <ItemGroup>
+<Reference Include="System.IdentityModel" />
+<Reference Include="System.Net" />
+<Reference Include="System.Net.Http.WebRequest" />
+<Reference Include="System.Runtime, Version=5.0.0.0"/>
+<Reference Include="System.Security" />
+</ItemGroup> -->
+<ItemGroup>
+<PackageReference Include="Aspose.Cells" Version="21.1.0" />
+<PackageReference Include="Aspose.Cells.GridWeb" Version="20.12.0" />
+<PackageReference Include="Aspose.PDF" Version="21.1.0" />
+<PackageReference Include="Azure.Core" Version="1.38.0" />
+<PackageReference Include="Azure.Identity" Version="1.11.4" />
+<PackageReference Include="Azure.Security.KeyVault.Secrets" Version="4.1.0" />
+<PackageReference Include="Microsoft.AnalysisServices.AdomdClient.NetCore.retail.amd64" Version="19.12.7.2-Preview" />
+<PackageReference Include="Microsoft.Azure.KeyVault.Core" Version="3.0.5" />
+<PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="5.0.0" />
+<PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration" Version="5.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="5.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="5.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="5.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.FileExtensions" Version="5.0.0" />
+<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="5.0.0" />
+<PackageReference Include="Microsoft.Identity.Client" Version="4.61.3" />
+<PackageReference Include="Microsoft.Identity.Client.Extensions.Msal" Version="4.61.3" />
+<PackageReference Include="Microsoft.IdentityModel.Clients.ActiveDirectory" Version="5.2.8" />
+<PackageReference Include="Microsoft.PowerBI.Api" Version="3.18.1" />
+<PackageReference Include="Microsoft.Rest.ClientRuntime" Version="2.3.24" />
+<PackageReference Include="Newtonsoft.Json" Version="13.0.1" />
+<PackageReference Include="RestSharp" Version="106.12.0" />
+<PackageReference Include="SendGrid" Version="9.26.0" />
+<PackageReference Include="SSH.NET" Version="2020.0.2" />
+<PackageReference Include="System.Buffers" Version="4.5.1" />
+<PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+<PackageReference Include="System.Diagnostics.DiagnosticSource" Version="6.0.1" />
+<PackageReference Include="System.Drawing.Common" Version="5.0.3" />
+<PackageReference Include="System.IO.Compression.ZipFile" Version="4.3.0" />
+<PackageReference Include="System.Memory" Version="4.5.4" />
+<PackageReference Include="System.Numerics.Vectors" Version="4.5.0" />
+<PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.0.0" />
+<PackageReference Include="System.Security.Cryptography.Algorithms" Version="4.3.1" />
+<PackageReference Include="System.Security.Cryptography.Cng" Version="5.0.0" />
+<PackageReference Include="System.Security.Cryptography.Encoding" Version="4.3.0" />
+<PackageReference Include="System.Security.Cryptography.Primitives" Version="4.3.0" />
+<PackageReference Include="System.Security.Cryptography.ProtectedData" Version="5.0.0" />
+<PackageReference Include="System.Security.Cryptography.X509Certificates" Version="4.3.2" />
+<PackageReference Include="System.Text.Encodings.Web" Version="5.0.1" />
+<PackageReference Include="System.Text.Json" Version="5.0.0" />
+<PackageReference Include="System.Text.RegularExpressions" Version="4.3.1" />
+<PackageReference Include="System.Threading.Tasks.Extensions" Version="4.5.4" />
+<PackageReference Include="System.ValueTuple" Version="4.5.0" />
+<PackageReference Include="WindowsAzure.Storage" Version="9.3.3" />
+<PackageReference Include="System.Data.SqlClient" Version="4.8.6" />
+</ItemGroup>
+<ItemGroup>
+<None Update="appSetings.Development.json">
+<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+</None>
+<None Update="appSettings.json">
+<CopyToOutputDirectory>Always</CopyToOutputDirectory>
+</None>
+</ItemGroup>
+</Project>
